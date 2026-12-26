@@ -7,15 +7,15 @@ import Link from "next/link";
 import { useRef, useState } from "react";
 
 const proof = [
-  ["ShapBill", "Business productivity product"],
+  ["Excel Expert", "Live cleaning-service website"],
   ["ShapBill", "Invoicing and billing product"],
   ["Nelvius Bank", "Digital banking platform"],
   ["Exports Royale", "Trade and export experience"],
-  ["Excel Expert", "Service business experience"],
+  ["Digital systems", "Products and service experiences"],
 ] as const;
 
 const showcases = [
-  { name: "ShapBill", type: "NelviusGrey Product", copy: "A focused workspace for invoices, receipts and everyday business administration.", image: "/images/work/shapbill/product-presentation.png", href: "/work/shapbill" },
+  { name: "Excel Expert", type: "Live Client Website", copy: "A wipe-clean hero, real job footage and three taps to a WhatsApp quote.", image: "/case-studies/eecs/desktop.webp", href: "/work/excel-expert-cleaning-services" },
   { name: "ShapBill", type: "Product", copy: "Modern invoicing made effortless.", image: "/images/work/shapbill/desktop-dashboard.png", href: "/work/shapbill" },
   { name: "Nelvius Bank", type: "Product", copy: "Digital banking, reimagined.", image: "/images/work/nelvius-bank/mobile-features.png", href: "/work/nelvius-bank" },
 ] as const;

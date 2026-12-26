@@ -120,7 +120,7 @@ export function ProjectExhibition({ compact = false }: { compact?: boolean }) {
             <div className="relative min-h-[25rem] overflow-hidden sm:min-h-[34rem]">
               <Image
                 src={active.image}
-                alt={`${active.title} conceptual visual`}
+                alt={`${active.title} ${"gallery" in active ? "website or product interface" : "conceptual visual"}`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 58vw"
                 unoptimized
